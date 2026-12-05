@@ -1,7 +1,7 @@
                  𒅌 | Мы все в одном окопе, это не соревнование | ⋆♱✮♱⋆
 
 - ⚚ AppSec, Agentic Security & Red Teaming, DevSecOps, Computer Vision & Image Processing, Data Analytics/Big Data & ML
-- 「 ✦  3AM -> Coffee -> Commit -> Breakthrough  ✦ 」
+- 「 ✦  Payload -> Algorithms -> Heavy Code -> Offensive Sec -> Strike -> Scale  ✦ 」
   
                                 - ▄︻デ══━一💥 ⚚
 <!---
