@@ -1,39 +1,26 @@
-```md
-<div align="center">
+# 𒅌
 
-<p><sub>𒅌 &nbsp; / &nbsp; PERSONAL PROFILE</sub></p>
+### Мы все в одном окопе, это не соревнование.
+`⋆♱✮♱⋆`
 
-<h2>Мы все в одном окопе, это не соревнование.</h2>
+---
 
-<p>⋆♱✮♱⋆</p>
+⚚ **APPSEC** · **AGENTIC SECURITY / RED TEAMING** · **DEVSECOPS**
 
-<hr width="65%">
+**COMPUTER VISION & PATTERN RECOGNITION** · **BIG DATA & ML**
 
-<p>
-  <code>AppSec</code> · <code>Agentic Security / Red Teaming</code> · <code>DevSecOps</code>
-  <br>
-  <code>Computer Vision & Pattern Recognition</code> · <code>Big Data & ML</code>
-</p>
+`‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙`
 
-<p>⚚ ‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙ ⚚</p>
+---
 
-<hr width="65%">
+> ⟡ **PAYLOAD** → **ALGORITHMS** → **OFFENSIVE SEC**
+>
+> ⟡ **STRIKE** → **PATCH** → **SCALE**
 
-<h3>⟡ THE OPERATING SEQUENCE ⟡</h3>
-
-<p>
-  <code>PAYLOAD</code> → <code>ALGORITHMS</code> → <code>OFFENSIVE SEC</code>
-  <br>
-  ↓
-  <br>
-  <code>STRIKE</code> → <code>PATCH</code> → <code>SCALE</code>
-</p>
-
-<pre>
-      ▄︻デ══━一 💥 ⚚
-</pre>
-
-<p><sub>⋆♱✮♱⋆ &nbsp; BUILD · BREAK · UNDERSTAND &nbsp; ⋆♱✮♱⋆</sub></p>
-
-</div>
+```text
+       ▄︻デ══━一 💥 ⚚
 ```
+
+---
+
+`𒅌` &nbsp; **⋆♱✮♱⋆**
