@@ -1,6 +1,3 @@
-
-
-
                   𒅌 | Мы все в одном окопе, это не соревнование | ⋆♱✮♱⋆
 
 - ⚚ **Agentic Security & Red Teaming** · **DevSecOps** · **Computer Vision & Pattern Recognition** · **Big Data & ML**
