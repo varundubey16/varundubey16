@@ -10,6 +10,7 @@
 ════════════════════════‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙══════════════════════════
 
 [![Stack Overflow](https://shields.io)](https://stackoverflow.com/users/varundubey16)
+[![Stack Overflow](https://img.shields.io/badge/-Stack%20Overflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/varundubey16)
 
 [![Codewars](https://shields.io)](https://codewars.com/users/varundubey16)
 
