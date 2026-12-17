@@ -9,11 +9,7 @@
 
 ════════════════════════‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙══════════════════════════
 
-[![Stack Overflow](https://shields.io)](https://stackoverflow.com/users/varundubey16)
 [![Stack Overflow](https://img.shields.io/badge/-Stack%20Overflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/varundubey16)
+[![Codewars](https://img.shields.io/badge/Codewars-B1361E?logo=codewars&logoColor=fff)](https://codewars.com/users/varundubey16)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?logo=hackerrank&logoColor=white)](https://hackerrank.com/profile/varundubey16)
 
-[![Codewars](https://shields.io)](https://codewars.com/users/varundubey16)
-
-[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://credly.com/users/varundubey16)
-
-[![HackerRank](https://shields.io)](https://hackerrank.com/profile/varundubey16)
