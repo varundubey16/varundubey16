@@ -10,6 +10,9 @@
 ════════════════════════‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙══════════════════════════
 
 [![Stack Overflow](https://shields.io)](https://stackoverflow.com/users/varundubey16)
+
 [![Codewars](https://shields.io)](https://codewars.com/users/varundubey16)
+
 [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://credly.com/users/varundubey16)
+
 [![HackerRank](https://shields.io)](https://hackerrank.com/profile/varundubey16)
